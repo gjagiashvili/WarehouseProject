@@ -1,0 +1,12 @@
+spring:
+  application:
+    name: warehouses
+  datasource:
+    url: jdbc:postgresql://localhost:4400/warehouse_db
+    username: postgres
+    password: postgres
+  jpa:
+    generate-ddl: false
+    show-sql: true
+  flyway:
+    enabled: true
